@@ -24,7 +24,7 @@ Feature: Calcular volumen de concreto
       | <volumen> |
 
 #-------------------------------------------------------------------------------------
-  /// Ejemplo:
+  # Ejemplo:
   | elemento_estructural | dimension_1 | dimension_2 | dimension_3 | volumen |
   | losa                 | 4.00        | 3.00        | 0.20        | 2.40 m³ |
   | viga                 | 5.00        | 0.30        | 0.50        | 0.75 m³ |
